@@ -19,6 +19,7 @@ nav a:hover{
 h2 a, h3 a, #forum a{
 	display: block;
 	text-decoration: none;
+	color: #000000;
 }
 footer{
 	background-color: #C3C3C3;
